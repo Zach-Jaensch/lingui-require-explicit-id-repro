@@ -1,0 +1,16 @@
+{
+  "name": "lingui-require-explicit-id-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal reproduction: lingui/require-explicit-id flags non-Lingui components named Select/Plural/SelectOrdinal",
+  "scripts": {
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "^8.59.3",
+    "eslint": "^9.28.0",
+    "eslint-plugin-lingui": "0.14.0",
+    "typescript": "^5.8.3"
+  }
+}
