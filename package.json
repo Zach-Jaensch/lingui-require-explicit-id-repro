@@ -5,9 +5,13 @@
   "type": "module",
   "description": "Minimal reproduction: lingui/require-explicit-id flags non-Lingui components named Select/Plural/SelectOrdinal",
   "scripts": {
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "poc": "node poc/run.mjs",
+    "poc:correctness": "node poc/correctness.mjs",
+    "poc:benchmark": "node poc/benchmark.mjs"
   },
   "devDependencies": {
+    "@eslint-community/eslint-utils": "^4.10.1",
     "@typescript-eslint/parser": "^8.59.3",
     "eslint": "^9.28.0",
     "eslint-plugin-lingui": "0.14.0",
